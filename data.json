@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:52:40Z",
+ "updatedAt": "2026-12-23T00:27:30Z",
  "source": "GeckoTerminal daily OHLCV on AMI pools with trades + $100 liquidity; fees = volume x fee tier",
  "days": {
   "2026-06-30": {
@@ -87,8 +87,8 @@
    "fees": 0.0068
   },
   "2026-11-18": {
-   "volume": 5.71,
-   "fees": 0.0171
+   "volume": 4.69,
+   "fees": 0.0141
   },
   "2026-11-19": {
    "volume": 16.78,
@@ -223,8 +223,8 @@
    "fees": 0.8449
   },
   "2026-12-22": {
-   "volume": 44.84,
-   "fees": 0.1345
+   "volume": 55.85,
+   "fees": 0.1675
   }
  }
 }
